@@ -2,7 +2,7 @@
 
 ## Release status
 
-Public visibility explicitly approved by the project owner in this chat. Proposed repository name: `wbc-cross-laboratory-generalisation`. Prepared locally; **not published**. GitHub integration was not installed/connected at the final check. No remote repository has been created and no files have been pushed.
+Public visibility explicitly approved by the project owner in this chat. Published through GitHub Desktop on 14 December 2026 at https://github.com/ammargoes100/wbc-cross-laboratory-generalisation. The Desktop publication dialog had “Keep this code private” unchecked. The initial release commit is `9cfc17a`; local main tracks origin/main. GitHub Desktop used the configured GitHub noreply commit identity. The GitHub integration was not used.
 
 ## Notebook and provenance review
 
