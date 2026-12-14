@@ -1,0 +1,15 @@
+rank_by_observed_TestA_macro_f1,experiment,target_labels,unlabelled_target_images,TestA_mean,TestA_sd,gain_mean,gain_sd,PBC_mean,compute_category
+1,fewshot_100_fixed2,100,0,0.7190,0.0585,0.5108,0.0495,0.8637,source CNN + 2 target fine-tune epochs
+2,resnet18_hue010,0,0,0.6438,0.0127,0.4356,0.0127,0.9939,source-only full CNN + colour jitter
+3,resnet18_hue000_adabn,0,8640,0.5638,0.0448,0.3556,0.0623,0.8294,source hue CNN + AdaBN
+4,resnet18_blur_scale_adabn,0,8640,0.5494,0.0174,0.3412,0.0061,0.8762,source blur CNN + AdaBN
+5,resnet18_hue003,0,0,0.5335,0.0168,0.3252,0.0280,0.9952,source-only full CNN + colour jitter
+6,resnet18_adabn,0,8640,0.5063,0.0230,0.2981,0.0160,0.6076,source CNN + target AdaBN
+7,resnet18_grayscale,0,0,0.5023,0.0605,0.2940,0.0762,0.9889,source-only full CNN + grayscale
+8,fewshot_25_fixed2,25,0,0.4888,0.0821,0.2805,0.0987,0.9657,source CNN + 2 target fine-tune epochs
+9,resnet18_frozen,0,0,0.4030,0.0130,0.1948,0.0309,0.8549,frozen backbone + source-trained head
+10,resnet18_hue000,0,0,0.3933,0.1025,0.1850,0.0963,0.9936,source-only full CNN + colour jitter
+11,resnet18_blur_scale,0,0,0.3514,0.1579,0.1432,0.1551,0.9895,source-only full CNN + blur/scale
+12,efficientnet_full,0,0,0.3239,0.0838,0.1157,0.0890,0.9934,source-only full CNN
+13,efficientnet_frozen,0,0,0.2995,0.0118,0.0913,0.0303,0.9442,frozen backbone + source-trained head
+14,resnet18_full,0,0,0.2082,0.0232,0.0000,0.0000,0.9931,source-only full CNN

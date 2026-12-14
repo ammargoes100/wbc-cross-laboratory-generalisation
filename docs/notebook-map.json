@@ -1,0 +1,58 @@
+[
+  {
+    "source": "wbc-domain-generalisation-fixed-rev3-2.ipynb",
+    "published": "notebooks/history/wbc-domain-generalisation-fixed-rev3-2.ipynb",
+    "changes": [
+      "outputs, attachments and metadata removed",
+      "personal checkpoint path made generic"
+    ]
+  },
+  {
+    "source": "wbc-domain-generalisation-fixed-rev3.ipynb",
+    "published": "notebooks/history/wbc-domain-generalisation-fixed-rev3.ipynb",
+    "changes": [
+      "outputs, attachments and metadata removed",
+      "personal checkpoint path made generic"
+    ]
+  },
+  {
+    "source": "wbc-domain-generalisation-rev-2.ipynb",
+    "published": "notebooks/history/wbc-domain-generalisation-rev-2.ipynb",
+    "changes": [
+      "outputs, attachments and metadata removed",
+      "personal checkpoint path made generic"
+    ]
+  },
+  {
+    "source": "wbc-domain-generalisation-rev4-final-demo.ipynb",
+    "published": "notebooks/history/wbc-domain-generalisation-rev4-final-demo.ipynb",
+    "changes": [
+      "outputs, attachments and metadata removed",
+      "personal checkpoint path made generic"
+    ]
+  },
+  {
+    "source": "wbc-domain-generalisation-rev5-completion.ipynb",
+    "published": "notebooks/history/wbc-domain-generalisation-rev5-completion.ipynb",
+    "changes": [
+      "outputs, attachments and metadata removed",
+      "personal checkpoint path made generic"
+    ]
+  },
+  {
+    "source": "wbc_domain_generalisation_fixed_rev3.ipynb",
+    "published": "notebooks/history/wbc_domain_generalisation_fixed_rev3.ipynb",
+    "changes": [
+      "outputs, attachments and metadata removed",
+      "personal checkpoint path made generic"
+    ]
+  },
+  {
+    "source": "wbc_domain_generalisation_rev4_final_demo.ipynb",
+    "published": "notebooks/history/wbc_domain_generalisation_rev4_final_demo.ipynb",
+    "changes": [
+      "outputs, attachments and metadata removed",
+      "personal checkpoint path made generic"
+    ]
+  }
+]

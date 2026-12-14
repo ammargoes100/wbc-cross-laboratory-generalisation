@@ -1,0 +1,2 @@
+experiment,seed,Raabin_source_test_macro_f1,PBC_target_test_macro_f1,PBC_target_accuracy
+efficientnet_b0_reverse,42,0.9375423610801533,0.26329155046276637,0.2543689320388349

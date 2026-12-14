@@ -1,0 +1,6 @@
+rank_by_F1_drop,class,baseline_PBC_F1_mean,baseline_TestA_F1_mean,F1_drop_mean,F1_drop_sd
+1,neutrophil,0.9950,0.0443,0.9507,0.0382
+2,monocyte,0.9867,0.0535,0.9331,0.0198
+3,basophil,0.9909,0.1044,0.8865,0.0378
+4,eosinophil,0.9986,0.1651,0.8335,0.0104
+5,lymphocyte,0.9945,0.6737,0.3208,0.1501

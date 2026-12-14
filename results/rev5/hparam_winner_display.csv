@@ -1,0 +1,2 @@
+selected_setting,selection_domain,PBC_val_macro_f1,PBC_test_macro_f1,TestA_macro_f1,TestA_accuracy,seed,note
+lr5e-05_size224,PBC_validation,0.9945,0.9924,0.1293,0.1586,42,"Exploratory sensitivity, no target-test grid s..."

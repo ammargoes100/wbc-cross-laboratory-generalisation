@@ -1,0 +1,450 @@
+[
+  {
+    "filename": "wbc-domain-generalisation-fixed-rev3-2.ipynb",
+    "bytes": 846708,
+    "sha256": "db34428785faaa9e4b20458268b07b797d1d77697fe9f6817591d0640ca5e679",
+    "cells": 44,
+    "executed_cells": 24,
+    "error_outputs": 0,
+    "code_sha256": "3d792dac7e9209048867791570024ffe1fc6db118d7756fc81207bb1b480c94a"
+  },
+  {
+    "filename": "wbc-domain-generalisation-fixed-rev3.ipynb",
+    "bytes": 840676,
+    "sha256": "049acfa5e00cc74f330f2e1b9ed6cb6e1077b8d3b1b4ed314bcf17b658bf5e1d",
+    "cells": 40,
+    "executed_cells": 21,
+    "error_outputs": 0,
+    "code_sha256": "1c7c649b577f5afb7a7c7a09da02487570ff53bbc818e424c3a90b12f89f037f"
+  },
+  {
+    "filename": "wbc-domain-generalisation-rev-2.ipynb",
+    "bytes": 38335,
+    "sha256": "60ad304f6afc6479844b88cf8a833a7e55df030b4d686c9ea28f5517dc7933fa",
+    "cells": 33,
+    "executed_cells": 3,
+    "error_outputs": 1,
+    "code_sha256": "43b8d44bfd50682cfc181dfd7329947fee1092004cef9011fa7be62092d2d6a0"
+  },
+  {
+    "filename": "wbc-domain-generalisation-rev.ipynb",
+    "bytes": 718018,
+    "sha256": "01697098ba79cc502c4f4bb0d52af6014ccb22ea0e600ca7518976a691ad4193",
+    "cells": 33,
+    "executed_cells": 19,
+    "error_outputs": 0,
+    "code_sha256": "43b8d44bfd50682cfc181dfd7329947fee1092004cef9011fa7be62092d2d6a0"
+  },
+  {
+    "filename": "wbc-domain-generalisation-rev.xpynb",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "status": "invalid JSON; excluded"
+  },
+  {
+    "filename": "wbc-domain-generalisation-rev3-final.ipynb",
+    "bytes": 846708,
+    "sha256": "db34428785faaa9e4b20458268b07b797d1d77697fe9f6817591d0640ca5e679",
+    "cells": 44,
+    "executed_cells": 24,
+    "error_outputs": 0,
+    "code_sha256": "3d792dac7e9209048867791570024ffe1fc6db118d7756fc81207bb1b480c94a",
+    "duplicate_of": "wbc-domain-generalisation-fixed-rev3-2.ipynb"
+  },
+  {
+    "filename": "wbc-domain-generalisation-rev3.ipynb",
+    "bytes": 846708,
+    "sha256": "db34428785faaa9e4b20458268b07b797d1d77697fe9f6817591d0640ca5e679",
+    "cells": 44,
+    "executed_cells": 24,
+    "error_outputs": 0,
+    "code_sha256": "3d792dac7e9209048867791570024ffe1fc6db118d7756fc81207bb1b480c94a",
+    "duplicate_of": "wbc-domain-generalisation-fixed-rev3-2.ipynb"
+  },
+  {
+    "filename": "wbc-domain-generalisation-rev4-final-demo.ipynb",
+    "bytes": 1647050,
+    "sha256": "310d375336d47cc7df1b8622b92c0c5bad7213dcbe152878dd5b6749fc984043",
+    "cells": 30,
+    "executed_cells": 15,
+    "error_outputs": 1,
+    "code_sha256": "600682a87a9020d1daf137b078784aa63050a8f997b9b663a889ec5743e07884"
+  },
+  {
+    "filename": "wbc-domain-generalisation-rev5-completion.ipynb",
+    "bytes": 343484,
+    "sha256": "65cd86590ddc2a2fa0d7d7daa7de4eb57e4d0bc6c6f11d166f66df4b25213903",
+    "cells": 23,
+    "executed_cells": 11,
+    "error_outputs": 0,
+    "code_sha256": "e23034fbcb4a63a7a0b483c94eb0638887084ed762e7391016ba049a64fb9537"
+  },
+  {
+    "filename": "wbc-domain-generalisation_rev.ipynb",
+    "bytes": 27110,
+    "sha256": "85fb87f5b29b6107b36d8b1ff0bbb1c61fc86ed463b101feef207b2f646b4400",
+    "cells": 33,
+    "executed_cells": 0,
+    "error_outputs": 0,
+    "code_sha256": "43b8d44bfd50682cfc181dfd7329947fee1092004cef9011fa7be62092d2d6a0"
+  },
+  {
+    "filename": "wbc_checkpoints.zip",
+    "bytes": 570464156,
+    "sha256": "d79dc963ebf6eedc92c7a4dc33704af8f6ddec2022edeb734ce624e0ff3e27ec",
+    "members": [
+      {
+        "name": "checkpoints/",
+        "bytes": 0
+      },
+      {
+        "name": "checkpoints/resnet18_full_blur_scale_colour.pt",
+        "bytes": 44795403
+      },
+      {
+        "name": "checkpoints/resnet18_full_colour_hue_0_03.pt",
+        "bytes": 44795083
+      },
+      {
+        "name": "checkpoints/resnet18_full_blur_scale_colour_adabn.pt",
+        "bytes": 44795595
+      },
+      {
+        "name": "checkpoints/resnet18_full.pt",
+        "bytes": 44792779
+      },
+      {
+        "name": "checkpoints/resnet18_full_fewshot_25_total.pt",
+        "bytes": 44794699
+      },
+      {
+        "name": "checkpoints/resnet18_full_best_colour_adabn.pt",
+        "bytes": 44794827
+      },
+      {
+        "name": "checkpoints/resnet18_full_colour_hue_0_10.pt",
+        "bytes": 44795083
+      },
+      {
+        "name": "checkpoints/resnet18_full_fewshot_100_total.pt",
+        "bytes": 44794827
+      },
+      {
+        "name": "checkpoints/resnet18_frozen.pt",
+        "bytes": 44793099
+      },
+      {
+        "name": "checkpoints/resnet18_full_grayscale.pt",
+        "bytes": 44794187
+      },
+      {
+        "name": "checkpoints/resnet18_full_colour_hue_0_00.pt",
+        "bytes": 44795019
+      },
+      {
+        "name": "checkpoints/resnet18_full_raabin_to_pbc.pt",
+        "bytes": 44794699
+      },
+      {
+        "name": "checkpoints/efficientnet_b0_frozen.pt",
+        "bytes": 16340065
+      },
+      {
+        "name": "checkpoints/efficientnet_b0_full.pt",
+        "bytes": 16339077
+      },
+      {
+        "name": "checkpoints/resnet18_full_adabn.pt",
+        "bytes": 44793227
+      }
+    ]
+  },
+  {
+    "filename": "wbc_domain_generalisation_fixed_rev3.ipynb",
+    "bytes": 58897,
+    "sha256": "7037ac6392125979a24acdb75b6189c2b0c404539ab1346cc78e8dd4beb8fd4c",
+    "cells": 37,
+    "executed_cells": 0,
+    "error_outputs": 0,
+    "code_sha256": "5c5932a7c49de333b1533dbed74072ccceef7088f3f2023b669e00ec22bd8329"
+  },
+  {
+    "filename": "wbc_domain_generalisation_rev4_final_demo.ipynb",
+    "bytes": 54699,
+    "sha256": "5b0655b62dc9a1e7574fe9817d711edf551a41cd9323376c779b7a999fea8030",
+    "cells": 29,
+    "executed_cells": 0,
+    "error_outputs": 0,
+    "code_sha256": "b947f1f4d8f646687f47be60bff72d6ceca7ca67fba1ebf6757bffc94bb08b41"
+  },
+  {
+    "filename": "wbc_domain_generalisation_rev5_completion.ipynb",
+    "bytes": 66454,
+    "sha256": "3eb51553e9d058eaaff082d6cd63f00327c7c537171c78b42df80b93075a8988",
+    "cells": 23,
+    "executed_cells": 0,
+    "error_outputs": 0,
+    "code_sha256": "e23034fbcb4a63a7a0b483c94eb0638887084ed762e7391016ba049a64fb9537"
+  },
+  {
+    "filename": "wbc_rev3_results-2.zip",
+    "bytes": 171015,
+    "sha256": "1262465148104771e0dcdf81eb846da336f87bca27a2597da4bd4630f36f39f2",
+    "members": [
+      {
+        "name": "resnet18_full_colour_hue_0_10_history.csv",
+        "bytes": 385
+      },
+      {
+        "name": "efficientnet_b0_full_history.csv",
+        "bytes": 385
+      },
+      {
+        "name": "class_counts.csv",
+        "bytes": 245
+      },
+      {
+        "name": "resnet18_full_raabin_to_pbc_history.csv",
+        "bytes": 384
+      },
+      {
+        "name": "results_final.csv",
+        "bytes": 5515
+      },
+      {
+        "name": "dataset_info.json",
+        "bytes": 402
+      },
+      {
+        "name": "resnet18_full_blur_scale_colour_history.csv",
+        "bytes": 385
+      },
+      {
+        "name": "fig_confusions.png",
+        "bytes": 82928
+      },
+      {
+        "name": "resnet18_full_grayscale_history.csv",
+        "bytes": 331
+      },
+      {
+        "name": "validation_results.csv",
+        "bytes": 1384
+      },
+      {
+        "name": "fig_source_target.png",
+        "bytes": 119236
+      },
+      {
+        "name": "efficientnet_b0_frozen_history.csv",
+        "bytes": 380
+      },
+      {
+        "name": "eda_rgb.png",
+        "bytes": 9568
+      },
+      {
+        "name": "resnet18_full_colour_hue_0_00_history.csv",
+        "bytes": 318
+      },
+      {
+        "name": "resnet18_full_grayscale_corrected_history.csv",
+        "bytes": 387
+      },
+      {
+        "name": "resnet18_full_colour_hue_0_03_history.csv",
+        "bytes": 387
+      },
+      {
+        "name": "resnet18_frozen_history.csv",
+        "bytes": 379
+      },
+      {
+        "name": "resnet18_full_history.csv",
+        "bytes": 256
+      }
+    ]
+  },
+  {
+    "filename": "wbc_rev3_results.zip",
+    "bytes": 168909,
+    "sha256": "d1df739bb356d2d006934eaa5c21d2d5c47050176afdaa5a85b966ee5506ffdc",
+    "members": [
+      {
+        "name": "resnet18_full_colour_hue_0_10_history.csv",
+        "bytes": 385
+      },
+      {
+        "name": "efficientnet_b0_full_history.csv",
+        "bytes": 385
+      },
+      {
+        "name": "class_counts.csv",
+        "bytes": 245
+      },
+      {
+        "name": "resnet18_full_raabin_to_pbc_history.csv",
+        "bytes": 384
+      },
+      {
+        "name": "results_final.csv",
+        "bytes": 5513
+      },
+      {
+        "name": "dataset_info.json",
+        "bytes": 402
+      },
+      {
+        "name": "resnet18_full_blur_scale_colour_history.csv",
+        "bytes": 385
+      },
+      {
+        "name": "fig_confusions.png",
+        "bytes": 82928
+      },
+      {
+        "name": "resnet18_full_grayscale_history.csv",
+        "bytes": 331
+      },
+      {
+        "name": "validation_results.csv",
+        "bytes": 1378
+      },
+      {
+        "name": "fig_source_target.png",
+        "bytes": 117615
+      },
+      {
+        "name": "efficientnet_b0_frozen_history.csv",
+        "bytes": 380
+      },
+      {
+        "name": "eda_rgb.png",
+        "bytes": 9568
+      },
+      {
+        "name": "resnet18_full_colour_hue_0_00_history.csv",
+        "bytes": 318
+      },
+      {
+        "name": "resnet18_full_colour_hue_0_03_history.csv",
+        "bytes": 387
+      },
+      {
+        "name": "resnet18_frozen_history.csv",
+        "bytes": 379
+      },
+      {
+        "name": "resnet18_full_history.csv",
+        "bytes": 256
+      }
+    ]
+  },
+  {
+    "filename": "wbc_rev4_final_results.zip",
+    "bytes": 2632362,
+    "sha256": "d29d9d0f2fb7ef2e8c3328a03f871d69b694a6d227150d377479fb2ecb00065b",
+    "members": [
+      {
+        "name": "rev4_testB_restricted.csv",
+        "bytes": 2477
+      },
+      {
+        "name": "fig_gradcam_qualitative.png",
+        "bytes": 2160321
+      },
+      {
+        "name": "rev4_gap_recovery_by_seed.csv",
+        "bytes": 577
+      },
+      {
+        "name": "rev4_multiseed_summary.csv",
+        "bytes": 665
+      },
+      {
+        "name": "training_histories_new_seeds.csv",
+        "bytes": 1977
+      },
+      {
+        "name": "gradcam_examples.csv",
+        "bytes": 376
+      },
+      {
+        "name": "run_manifest.json",
+        "bytes": 609
+      },
+      {
+        "name": "rev4_paired_bootstrap_testA_seed42.csv",
+        "bytes": 205
+      },
+      {
+        "name": "rev4_multiseed_testA.csv",
+        "bytes": 4254
+      },
+      {
+        "name": "demo_example_predictions.csv",
+        "bytes": 489
+      },
+      {
+        "name": "dataset_info.json",
+        "bytes": 433
+      },
+      {
+        "name": "fig_testB_comparison.png",
+        "bytes": 109473
+      },
+      {
+        "name": "fig_three_seed_testA.png",
+        "bytes": 74687
+      },
+      {
+        "name": "sampled_near_duplicate_candidates.csv",
+        "bytes": 18
+      },
+      {
+        "name": "rev4_reverse_efficientnet.csv",
+        "bytes": 174
+      },
+      {
+        "name": "fig_live_demo_example.png",
+        "bytes": 329927
+      }
+    ]
+  },
+  {
+    "filename": "WBC_FINAL_REPORT.pdf",
+    "sha256": "f9562cbea5b9d5fa7713ce4b0ae3cacc38fa73be6d5b1e2043b3fcb5f0c876c5",
+    "bytes": 806734,
+    "status": "reference; original not published"
+  },
+  {
+    "filename": "project-proposal.pdf [original filename redacted]",
+    "sha256": "64f46bbbd2719f7565356a4124b4c373827e4d9ff0674274692c956b4286c6f2",
+    "bytes": 357593,
+    "status": "reference; original not published"
+  },
+  {
+    "filename": "WBC_Cross_Lab_Final_Report_High_Contrast_Visuals.docx",
+    "sha256": "c45f741f7feb0805322363b5d34a72199ce73cbb889c6704dcd95ee6835e4e40",
+    "bytes": 3452969,
+    "status": "reference; original not published"
+  },
+  {
+    "filename": "WBC_Cross_Lab_Final_Report_Adelaide_Palette_Consistent.docx",
+    "sha256": "7e1f44abaeb27049882254f556bed5d27475780dcea4296188eef5db28798e28",
+    "bytes": 4140375,
+    "status": "reference; original not published"
+  },
+  {
+    "filename": "WBC_Milestone_Report_Complete_Draft.docx",
+    "sha256": "d0fe5091b0dd642cfcffdcc6e3a718c478b79017a98f90e45e58ecf4b2421caa",
+    "bytes": 260468,
+    "status": "reference; original not published"
+  },
+  {
+    "filename": "Project_Knowledge_Transfer_WBC.pdf",
+    "sha256": "147d86bc0534577d10da6e70cc524c0bcac8abd1b42c3e64ad3bbc463d5e12b9",
+    "bytes": 41118,
+    "status": "reference; original not published"
+  }
+]

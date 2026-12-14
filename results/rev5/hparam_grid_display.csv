@@ -1,0 +1,7 @@
+setting,seed,learning_rate,resolution,max_epochs,PBC_val_macro_f1,PBC_val_accuracy,checkpoint,best_epoch
+lr5e-05_size224,42,0.0000,224,3,0.9945,0.9955,rev5_hparam_lr5e-05_size224_seed42.pt,2
+lr1e-04_size224,42,0.0001,224,3,0.9938,0.9948,rev5_hparam_lr1e-04_size224_seed42.pt,2
+lr5e-05_size128,42,0.0000,128,3,0.9924,0.9935,rev5_hparam_lr5e-05_size128_seed42.pt,2
+lr2e-04_size128,42,0.0002,128,3,0.9920,0.9942,rev5_hparam_lr2e-04_size128_seed42.pt,3
+lr2e-04_size224,42,0.0002,224,3,0.9913,0.9929,rev5_hparam_lr2e-04_size224_seed42.pt,2
+lr1e-04_size128,42,0.0001,128,3,0.9874,0.9909,rev5_hparam_lr1e-04_size128_seed42.pt,3

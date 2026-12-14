@@ -1,0 +1,6 @@
+,PBC train,PBC val,PBC test,Raabin train pool,Raabin val,Raabin Test-A
+basophil,852,183,183,180,32,89
+eosinophil,2181,468,468,632,112,322
+lymphocyte,850,182,182,2063,364,1034
+monocyte,994,213,213,477,84,234
+neutrophil,2331,499,499,5296,935,2660
